@@ -12,9 +12,7 @@
 
 <h3 align="center">Good picks for your champ select, each with its reason.<br>A warning before you lock into a bad matchup.</h3>
 
-<!-- video slot 0: the teaser, 12 s (release/github-page/video/0-teaser.mp4). Drag the mp4 into the README editor on github.com and put the user-attachments link it gives on its own line here. -->
-
-<!-- room for a stats chart (a separate decision, not built) -->
+https://github.com/user-attachments/assets/1e591932-21dc-4231-9417-2a4d032f6e74
 
 <p align="center">Never picks, bans or locks in for you &nbsp;·&nbsp; No overlay, nothing shown in the game &nbsp;·&nbsp; No other players' names</p>
 
