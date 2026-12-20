@@ -12,7 +12,7 @@
 
 <h3 align="center">Good picks for your champ select, each with its reason.<br>A warning before you lock into a bad matchup.</h3>
 
-https://github.com/user-attachments/assets/1e591932-21dc-4231-9417-2a4d032f6e74
+<p align="center"><img src="docs/img/teaser.webp" alt="Pocket Pick in a live champ select: the pick list, the Overview of the hovered pick with its counters, and the Build tab with the build for this game." width="100%"></p>
 
 <p align="center">Never picks, bans or locks in for you &nbsp;·&nbsp; No overlay, nothing shown in the game &nbsp;·&nbsp; No other players' names</p>
 
