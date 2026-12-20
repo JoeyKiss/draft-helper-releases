@@ -1,0 +1,18 @@
+name: Idea
+description: Something you would like Pocket Pick to do.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Pocket Pick do?
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When would it help?
+      description: Optional. The moment in champ select, the game or after it where you missed it.
+    validations:
+      required: false

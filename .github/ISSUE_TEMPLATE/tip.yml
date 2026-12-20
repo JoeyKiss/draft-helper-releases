@@ -1,0 +1,42 @@
+name: Wrong or missing tip
+description: A matchup tip that is wrong or out of date, or one you would add.
+labels: ["tip"]
+body:
+  - type: input
+    id: champion
+    attributes:
+      label: Champion
+      description: The champion the tip is for.
+      placeholder: Camille
+    validations:
+      required: true
+  - type: input
+    id: enemy
+    attributes:
+      label: Enemy
+      description: The lane opponent, if the tip is about a matchup.
+      placeholder: Teemo
+    validations:
+      required: false
+  - type: input
+    id: topic
+    attributes:
+      label: Ability or topic
+      description: The ability the tip is about, or its topic (trading, waves, ganks, items, level 6, ...).
+      placeholder: Teemo's blind (Q)
+    validations:
+      required: false
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, or what is missing?
+      description: What the tip says now and what is wrong with it, or the tip you would add.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Optional. A video with its time, a guide or a thread that backs it up.
+    validations:
+      required: false

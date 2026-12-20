@@ -1,0 +1,37 @@
+name: Bug
+description: Something in Pocket Pick does not work as it should.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pocket Pick version
+      description: In Settings, at the bottom (for example Version 1.4.0 wide).
+      placeholder: 1.4.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      description: If you can. Was it in champ select, in the planner or in My games?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional. Drag a picture in here. Please cover other players' names.
+    validations:
+      required: false
