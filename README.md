@@ -31,6 +31,9 @@ Hover a champion in champ select: if it is countered, you see it before you lock
 <td width="40%"><h3>Plan the draft</h3>Plan drafts outside a game, or read one from a screenshot (experimental).<br><br>The Summary shows each lane's edge and when your team is stronger, plus team strength and comps.</td>
 <td width="60%" align="center"><img src="docs/img/summary.webp" alt="The Summary of a complete draft: each lane with its edge, and the power curve of both teams by game length"></td>
 </tr>
+<tr>
+<td colspan="2" align="center"><b>Ever wondered how good the comp of the streamer you watch really is?</b><br>Take a screenshot of their champ select, loading screen or TAB scoreboard (pro drafts work too), and the draft opens in the planner.<br><br><img src="docs/img/reader.webp" alt="The screenshot reader after reading an in-game scoreboard: a green box on every portrait, 10 of 10 picks recognised, Warwick, Kha'Zix, Karma, Sivir and Seraphine against Ambessa, Naafiri, Orianna, Ezreal and Taliyah, with the Load into planner button" width="85%"></td>
+</tr>
 </table>
 
 <table>
@@ -73,7 +76,24 @@ Settings (the gear, top right), Theme. My favourite: Dark Star.
 
 <img src="docs/img/darkstar.webp" alt="The whole app window in the Dark Star theme: your team, the pick list with Sylas selected, his reasons and the enemy team" width="100%">
 
-Also: what your pick drops to if countered, blind pick risk, pick order and role swaps, an elo setting from Safe to High elo. Every number shows its patch, rank and game count; the statistics update by themselves every few days.
+### More in champ select
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Pick order trade</b><br>When a teammate asks to trade pick order: trade or keep, and why.<p align="center"><img src="docs/img/trade.webp" alt="Your jungler on Lillia, first pick, asks you, fourth pick on Orianna, to trade pick order: Lillia is countered in 14% of games, Orianna in 8%, so the card says Trade, with the reason" width="100%"></p></td>
+<td width="50%" valign="top"><b>Role swaps</b><br>Once all ten are in: a role swap that wins more, when there is one.<p align="center"><img src="docs/img/swap.webp" alt="Swap roles with Yone? Your Anivia to top and Yone to mid, +2.2%, with the champ select timer under it" width="75%"></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Blind pick risk</b><br>How often a pick gets countered by the enemies still to pick, and by whom.<p align="center"><img src="docs/img/blind.webp" alt="Katarina marked Easy to counter, 18%; its popup: countered in about 18% of games, bad into Cho'Gath, Kayle and Vladimir, good into Taliyah, Syndra and Swain" width="100%"></p></td>
+<td width="50%" valign="top"><b>Peek</b><br>With the pick list hidden: your build on Overview, the lane tips on Build, without switching tabs.<p align="center"><img src="docs/img/peek.webp" alt="Your build hovered beside the tabs: this game's build and boots for Sylas, without leaving Overview" width="100%"></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>If countered</b><br>Each pick's winrate if the enemies still to pick counter it. Green: holds up best.<p align="center"><img src="docs/img/countered.webp" alt="If countered switched on: Shaco 52.4%, 47.3% if countered; Rek'Sai 53.3%, 50.5% if countered, in green as the pick that holds up best" width="100%"></p></td>
+<td width="50%" valign="top"><b>Flex picks</b><br>Enemy picks that play two roles, with how often they play each.<p align="center"><img src="docs/img/flex.webp" alt="The enemy Lux marked Flex: support in 60% of games, mid in 39%" width="75%"></p></td>
+</tr>
+</table>
+
+Also: an elo setting from Safe to High elo. Every number shows its patch, rank and game count; the statistics update by themselves every few days.
 
 ## Install
 
@@ -167,7 +187,7 @@ Planned for early 2027, not promised; your feedback can change the order. What c
 - Too much AD or AP: a warning before you lock in
 - Team comps: what yours tends to beat
 - Item power spikes on the power curve, for the new season
-- A better screenshot reader: phone photos and more sites
+- A better screenshot reader: drafts from more sites
 - More tips, especially for rare matchups
 
 Pocket Pick is registered in Riot's developer portal, and its review is pending. Once the production key is granted:
