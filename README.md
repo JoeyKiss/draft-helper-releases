@@ -117,7 +117,7 @@ Updates come through the app. To uninstall: Windows Settings, Apps, Pocket Pick;
 - An internet connection for the statistics and updates, at least every 2 days for the key check
 - The app is in English and works with every League server
 
-Pocket Pick is in a free tester round. The key is also in the Pocket Pick post in #i-made-this on the Riot Games Developer Discord. It lets the round be paused if Riot asks while Pocket Pick's review is pending; once the review is settled, it goes away. It is checked on your PC against a list of hashes. The key never leaves your PC; a short id made from it goes with your tip votes, the same for everyone using this key.
+Pocket Pick is in a free tester round. The key lets the round be paused if Riot asks while Pocket Pick's review is pending; once the review is settled, it goes away. It is checked on your PC against a list of hashes. The key never leaves your PC; a short id made from it goes with your tip votes, the same for everyone using this key.
 
 The app checks for updates when it starts and every 6 hours, and when a new version is out it shows "Install and restart". Your key, settings and pool stay.
 
