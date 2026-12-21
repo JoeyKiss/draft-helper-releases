@@ -3,7 +3,8 @@
 (.github/workflows/feedback.yml), standard library only.
 
 What it does each run:
-- Forum posts in #feedback become issues (labels bug / tip / idea from the post's tag, plus "from discord"). The bot
+- Forum posts in #bugs and #ideas become issues (label bug or idea from the forum, plus "from discord"; #bugs was
+  #feedback, where a Bug, Idea or Tip tag set the label, and old posts keep theirs). The bot
   answers in the post "Logged as #N" and sets the Logged tag. Edits and later replies in the post follow into the issue.
   The post's thumbs-up count (without the poster and the bot) goes into the issue, with the "3+ agree" label from 3 on.
   A closed issue gets an answer in the post (Done or Not planned tag); a reopened one is answered too. A post deleted in
@@ -393,9 +394,13 @@ class Sync:
     # ---- forum posts
 
     def forums(self):
-        """The forums this job reads: #feedback, and #tip-suggestions once the setup has made it."""
+        """The forums this job reads: #bugs (once #feedback, same id), #ideas and #tip-suggestions once the setup has
+        made them. A post without a kind tag takes its forum's kind: Bug in #bugs, Idea in #ideas."""
         out = [{"id": self.cfg["forum"], "tags": self.cfg["tags"], "kinds": tuple(TAG_LABEL), "kind_label": TAG_LABEL,
-                "extra": [], "head": "Discord feedback", "title": "Feedback"}]
+                "kind": "Bug" if self.cfg.get("ideas_forum") else "", "extra": [], "head": "Discord feedback", "title": "Feedback"}]
+        if self.cfg.get("ideas_forum"):
+            out.append({"id": self.cfg["ideas_forum"], "tags": self.cfg.get("ideas_tags", {}), "kinds": ("Idea",),
+                        "kind_label": {"Idea": "idea"}, "kind": "Idea", "extra": [], "head": "Discord idea", "title": "Idea"})
         if self.cfg.get("tip_forum"):
             out.append({"id": self.cfg["tip_forum"], "tags": self.cfg.get("tip_tags", {}), "kinds": TIP_KINDS,
                         "kind_label": {}, "extra": [TIP_SUGGESTION], "head": "Tip suggestion", "title": "Tip suggestion"})
@@ -490,7 +495,9 @@ class Sync:
     def forum_post(self, thread, starter, entry):
         tid = thread["id"]
         kinds = [k for k in self.tag_names(thread) if k in self.cur["kinds"]]
-        kind = kinds[0] if kinds else ""
+        kind = kinds[0] if kinds else self.cur.get("kind", "")
+        if not kinds and entry and entry["state"].get("kind"):
+            kind = entry["state"]["kind"]  # logged in #feedback with a Bug or Idea tag, which #bugs no longer has
         author = starter["author"]["id"]
         agree = self.agree_count(tid, author)
         shots = len(starter.get("attachments", []))

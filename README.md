@@ -125,12 +125,12 @@ The app checks for updates when it starts and every 6 hours, and when a new vers
 
 ## Feedback
 
-Post in #feedback on the [Pocket Pick Discord](https://discord.gg/f8sQ6dHPCD) or [open an issue](https://github.com/JoeyKiss/draft-helper-releases/issues/new/choose). Anything counts, small or big.
+Post a bug in #bugs or an idea in #ideas on the [Pocket Pick Discord](https://discord.gg/f8sQ6dHPCD) or [open an issue](https://github.com/JoeyKiss/draft-helper-releases/issues/new/choose). Anything counts, small or big.
 
 <details>
 <summary><b>How feedback is handled</b></summary>
 
-Matchup tips to add or fix go in #tip-suggestions on the Discord. Each post there and in #feedback is copied here as an issue, without your name, and you get a reply in Discord when it is done. An issue here needs a GitHub account. Inside the app, every tip has a like and a dislike: they reach the developer directly, and their counts may be listed in the issues here, without your name.
+Matchup tips to add or fix go in #tip-suggestions on the Discord. Each post there, in #bugs and in #ideas is copied here as an issue, without your name, and you get a reply in Discord when it is done. An issue here needs a GitHub account. Inside the app, every tip has a like and a dislike: they reach the developer directly, and their counts may be listed in the issues here, without your name.
 
 </details>
 
