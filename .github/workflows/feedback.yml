@@ -1,10 +1,10 @@
-# Copies feedback from the Pocket Pick Discord server into issues, every hour (.github/feedback/sync.py).
+# Copies feedback from the Pocket Pick Discord server into issues, once a day (.github/feedback/sync.py).
 # The bot token is the repository secret DISCORD_BOT_TOKEN; the log shows counts only, never feedback text.
 name: Feedback from Discord
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 16 * * *"
   workflow_dispatch:
 
 permissions:
