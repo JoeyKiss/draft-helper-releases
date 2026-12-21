@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/banner.png" alt="Pocket Pick: good picks for your draft, each with its reason. Counter warnings before you lock in. Below it the app in a draft where your jungle pick is open: the pick list with two Magic picks, Sylas selected with his tips." width="100%"></p>
+<p align="center"><img src="docs/img/banner.png" alt="Pocket Pick: good picks for your draft, and why each one works. Counter warnings before you lock in. Below it the app in a draft where your jungle pick is open: the pick list with two Magic picks, Sylas selected with his tips." width="100%"></p>
 
 <p align="center">
 <a href="https://github.com/JoeyKiss/draft-helper-releases/releases/latest/download/PocketPickTester_x64-setup.exe"><img src="docs/img/download.png" alt="Download for Windows" width="262"></a>
@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2a3140?style=flat-square&labelColor=1e2430" alt="Windows 10 or 11">
 </p>
 
-<h3 align="center">Good picks for your champ select, each with its reason.<br>A warning before you lock into a bad matchup.</h3>
+<h3 align="center">Not just your lane: picks that fit your whole draft.</h3>
 
 <p align="center"><img src="docs/img/teaser.webp" alt="Pocket Pick in a live champ select: the pick list, the Overview of the hovered pick with its counters, and the Build tab with the build for this game." width="100%"></p>
 
@@ -94,6 +94,12 @@ Settings (the gear, top right), Theme. My favourite: Dark Star.
 </table>
 
 Also: an elo setting from Safe to High elo. Every number shows its patch, rank and game count; the statistics update by themselves every few days.
+
+## Does it work?
+
+We checked the draft winrate on 388,241 real Master+ games from patches it had never seen. When a full draft shows 60%, those teams won about 60%.
+
+<p align="center"><img src="docs/img/accuracy.png" alt="Does the draft predict the winner? Win chance shown against how often those teams actually won, on 236,889 games of patch 16.23 and 151,352 of 16.24. Champion winrates alone stay between about 40 and 60%; the Pocket Pick draft line follows the diagonal from about 30 to 70% on both patches, within 3 points, and is 3.4 times as far from a coin flip." width="100%"></p>
 
 ## Install
 
