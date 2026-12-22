@@ -56,11 +56,21 @@ Items, runes, spells and skill order for this draft, changed where the enemy tea
 </tr>
 </table>
 
+### In game
+
+One page for the game itself: your items on a time line, your skills, the tips against your lane opponent and how to play your champion. It opens when the game starts, says the same as in champ select, and changes nothing during the game.
+
+<p align="center"><img src="docs/img/ingame.webp" alt="The In game page for Camille against Garen: her items at the minute they are usually finished, start and max order of her skills, tips against Garen and how to play Camille" width="800"></p>
+
 ### My games
 
 Your games from the League client: both teams with their items and the gold difference per lane, a verdict on your draft, and who you could have drafted. Watch the replay in one click.
 
 <p align="center"><img src="docs/img/games.webp" alt="My games with the tutorial's example game: a win, your Syndra against Ahri, both teams with KDA, items, CS and the gold difference per lane, and the replay buttons" width="753"></p>
+
+The Champions page shows how much you have played each champion and how fresh you are on it, from your mastery points in the client. They stay on your PC.
+
+<p align="center"><img src="docs/img/champions.webp" alt="Champion cards with a six part bar: Thresh, Veteran, in form; Ahri, Expert, in form; Jinx, Experienced, warm, 2 to 15 games to form; Nocturne, Veteran, cold (sample data)" width="100%"></p>
 
 ### Your pool
 
@@ -85,7 +95,7 @@ Settings (the gear, top right), Theme. My favourite: Dark Star.
 </tr>
 <tr>
 <td width="50%" valign="top"><b>Blind pick risk</b><br>How often a pick gets countered by the enemies still to pick, and by whom.<p align="center"><img src="docs/img/blind.webp" alt="Katarina marked Easy to counter, 18%; its popup: countered in about 18% of games, bad into Cho'Gath, Kayle and Vladimir, good into Taliyah, Syndra and Swain" width="100%"></p></td>
-<td width="50%" valign="top"><b>Peek</b><br>With the pick list hidden: your build on Overview, the lane tips on Build, without switching tabs.<p align="center"><img src="docs/img/peek.webp" alt="Your build hovered beside the tabs: this game's build and boots for Sylas, without leaving Overview" width="100%"></p></td>
+<td width="50%" valign="top"><b>Ban ideas</b><br>Up to five bans that protect your own champions, with the winrate you lose against each. Gold: worth more than the usual ban.<p align="center"><img src="docs/img/bans.webp" alt="Worth a ban, for Malphite, Ornn and Sett: Sylas in gold with -5.7%, then Dr. Mundo, Mordekaiser, Zaahen and Singed, each with the champion it hurts most" width="100%"></p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><b>If countered</b><br>Each pick's winrate if the enemies still to pick counter it. Green: holds up best.<p align="center"><img src="docs/img/countered.webp" alt="If countered switched on: Shaco 52.4%, 47.3% if countered; Rek'Sai 53.3%, 50.5% if countered, in green as the pick that holds up best" width="100%"></p></td>
